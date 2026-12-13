@@ -1,0 +1,37 @@
+{
+  "name": "dsh-image-to-chat",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "图片右键菜单加一行「添加到对话框」：把聊天/预览里的图片一键作为附件放进当前会话输入框。",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "meta": {
+    "title": "图片添加到对话框",
+    "description": "图片右键菜单新增「添加到对话框」，一键入输入框附件栏。"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "tests/client-regression.mjs",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  }
+}
